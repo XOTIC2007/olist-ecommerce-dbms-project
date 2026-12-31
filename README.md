@@ -4,8 +4,7 @@ An end-to-end Database Management Systems (DBMS) mini project built with **MySQL
 
 ## Dashboard Preview
 
-> Replace this line with your Power BI screenshot after uploading it to `assets/dashboard.png`:
-> `![Power BI Dashboard](assets/dashboard.png)`
+![Power BI Dashboard](screenshot/dashboard.png)
 
 ## Project Contents
 
